@@ -1,0 +1,18 @@
+{
+  "tag_name": "v3.5.4",
+  "highlights": [
+    "轻声更清楚，减少句尾被盖住的情况",
+    "更新房间邀请和下载链接",
+    "精简安装包"
+  ],
+  "html_url": "https://github.com/soberbw/shanghao/releases/tag/v3.5.4",
+  "assets": [
+    {
+      "sha256": "1ccaf67a80f863dd88d14ef4659c014050c4f591a699f4e635115f99f42abb02",
+      "size": 215295779,
+      "name": "ShangHao-3.5.4-Setup-x64.exe",
+      "browser_download_url": "https://github.com/soberbw/shanghao/releases/download/v3.5.4/ShangHao-3.5.4-Setup-x64.exe"
+    }
+  ],
+  "published_at": "2026-12-18T19:42:30.6534272Z"
+}

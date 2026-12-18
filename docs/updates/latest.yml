@@ -1,0 +1,9 @@
+version: 3.5.4
+files:
+  - url: https://github.com/soberbw/shanghao/releases/download/v3.5.4/ShangHao-3.5.4-Setup-x64.exe
+    sha512: 2qTo9s/IXGTCpciqdvIzI8JxV6DZNI3eRXBzWxmsRTfZVTDuLT5q4SBnRea4JvHTm/+tNsQCaLYrAKXn9yfrYQ==
+    size: 215295779
+path: https://github.com/soberbw/shanghao/releases/download/v3.5.4/ShangHao-3.5.4-Setup-x64.exe
+sha512: 2qTo9s/IXGTCpciqdvIzI8JxV6DZNI3eRXBzWxmsRTfZVTDuLT5q4SBnRea4JvHTm/+tNsQCaLYrAKXn9yfrYQ==
+releaseDate: '2026-12-18T12:40:05.992Z'
+
