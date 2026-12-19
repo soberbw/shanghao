@@ -1,8 +1,8 @@
 version: 3.5.5
 files:
-  - url: https://47.94.230.179/downloads/v3.5.5/ShangHao-3.5.5-Setup-x64.exe
+  - url: https://github.com/soberbw/shanghao/releases/download/v3.5.5/ShangHao-3.5.5-Setup-x64.exe
     sha512: 8eLlUALWTkte1sVe/1XW3mS1ylE7s81pDWYv9BIa5qS7z26FWozExPIdkkQyG7IC12voaPMZM/cJhuzCPfVHKw==
     size: 211775004
-path: https://47.94.230.179/downloads/v3.5.5/ShangHao-3.5.5-Setup-x64.exe
+path: https://github.com/soberbw/shanghao/releases/download/v3.5.5/ShangHao-3.5.5-Setup-x64.exe
 sha512: 8eLlUALWTkte1sVe/1XW3mS1ylE7s81pDWYv9BIa5qS7z26FWozExPIdkkQyG7IC12voaPMZM/cJhuzCPfVHKw==
 releaseDate: '2026-12-19T08:36:18.040Z'
