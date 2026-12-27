@@ -6,7 +6,7 @@
 
 <p align="center"><strong>给三五个朋友开黑用的 Windows 语音房</strong></p>
 <p align="center">
-  <a href="https://github.com/soberbw/shanghao/releases/download/v3.5.5/ShangHao-3.5.5-Setup-x64.exe"><strong>下载 Windows 10 / 11 安装包（x64）</strong></a>
+  <a href="https://47.94.230.179/downloads/v3.5.7/ShangHao-3.5.7-Setup-x64.exe"><strong>下载 Windows 10 / 11 安装包（x64）</strong></a>
  　·　<a href="https://soberbw.github.io/shanghao/">官网</a>
  　·　<a href="https://github.com/soberbw/shanghao/releases/latest">更新说明</a>
  　·　<a href="https://github.com/soberbw/shanghao/issues">反馈问题</a>
@@ -37,7 +37,7 @@
 
 不在同一个网络时，临时联机可以选服务器房间。在同一个局域网里，也可以试试直接连接。朋友发来的六位号如果以 0 开头，记得把 0 一起填上。
 
-![上号首页，创建、查找和进入上次房间的入口](docs/notes/v3.5.4/home.png)
+![上号首页，创建、查找和进入上次房间的入口](docs/notes/v3.5.7/home.png)
 
 <details>
 <summary>临时联机和返回房间</summary>
@@ -74,7 +74,7 @@
 
 <img src="docs/screens/tour-game.webp" alt="不同游戏的电脑画面" width="57%"> <img src="docs/screens/tour-hero.webp" alt="小竹 · 九尾妖狐 · 单双排" width="40%">
 
-**谁暂时不在？** 点吃饭、厕所或电话，角色动作和名字下方的状态会一起变。电话模式会静音电脑声音和房间麦克风。连续 30 分钟无操作会自动离开并静音，回来后恢复原麦克风状态。手动离开需要自己取消。
+**谁暂时不在？** 点吃饭、厕所或电话，角色动作和名字下方的状态会一起变。电话模式会静音电脑声音和房间麦克风。长时间没有键盘操作会自动离开并静音，回来后恢复原麦克风状态。手动离开需要自己取消。
 
 <img src="docs/screens/tour-states.webp" alt="暂时离开、通话中、吃饭中、去厕所和对局中的五个角色" width="90%">
 
@@ -102,6 +102,10 @@
 ## 聊天与语音包
 
 每间房的聊天记录分开保存。图片可以放大，链接可以预览。把常用攻略、战绩截图或约好的集合时间拖进「房间收藏」，下次不用往上翻聊天记录。朋友新添了收藏，入口会亮起红点。
+
+拖动自己发出的消息或自己分享的助手回答，还可以选择「拖到这里删除」。这会对全房间永久删除该消息。
+
+![拖动消息时显示收藏与删除](docs/notes/v3.5.7/drag.png)
 
 想在游戏里随手放一句语音或一段小曲，可以直接用聊天框上方的预设，也可以配一套自己的快捷消息。
 
@@ -136,6 +140,10 @@
 </details>
 
 ## 纪事与录音
+
+选择「双栏」同时看聊天和纪事。拖动分隔线调整比例，双击还原。鼠标靠近上下边缘即可使用转录栏和聊天输入框。
+
+![双栏里的聊天和纪事](docs/notes/v3.5.7/room.png)
 
 想知道昨晚发生了什么、想留住刚才的笑话、想复盘整场对话，分别用下面三个入口。**记录前，请先和房间里的朋友说好。**
 

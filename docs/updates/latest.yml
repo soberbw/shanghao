@@ -1,8 +1,8 @@
-version: 3.5.6
+version: 3.5.7
 files:
-  - url: https://47.94.230.179/downloads/v3.5.6/ShangHao-3.5.6-Setup-x64.exe
-    sha512: ucNBMJGQ46mIdMvevIuclgPpmK2vxhrsvzZftHJfZY/bRAp3et/Grw4Ne4ruC0A9ab6eHOLu586MFzEdXPFkIA==
-    size: 207866777
-path: https://47.94.230.179/downloads/v3.5.6/ShangHao-3.5.6-Setup-x64.exe
-sha512: ucNBMJGQ46mIdMvevIuclgPpmK2vxhrsvzZftHJfZY/bRAp3et/Grw4Ne4ruC0A9ab6eHOLu586MFzEdXPFkIA==
-releaseDate: '2026-12-20T11:29:52.988Z'
+  - url: https://47.94.230.179/downloads/v3.5.7/ShangHao-3.5.7-Setup-x64.exe
+    sha512: dhfmRHwwfa7pChc0u8eSUT4IGj2gzewO/d7uaO/q9vP3zQF5BktNAu+0BTOnwjo9YieiK69CjGRi6Z8TC/05zQ==
+    size: 206993945
+path: https://47.94.230.179/downloads/v3.5.7/ShangHao-3.5.7-Setup-x64.exe
+sha512: dhfmRHwwfa7pChc0u8eSUT4IGj2gzewO/d7uaO/q9vP3zQF5BktNAu+0BTOnwjo9YieiK69CjGRi6Z8TC/05zQ==
+releaseDate: '2026-12-27T12:46:32.776Z'
