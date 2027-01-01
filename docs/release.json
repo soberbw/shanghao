@@ -1,18 +1,18 @@
 {
-  "tag_name": "v3.5.7",
+  "tag_name": "v3.5.9",
   "highlights": [
-    "双栏同时看聊天和纪事",
-    "拖动消息收藏或删除",
-    "改进组队对局记录和退房悬浮窗"
+    "全新原木房间与昼夜光影",
+    "简洁模式与独立快捷消息开关",
+    "键鼠恢复暂离前的语音状态"
   ],
-  "html_url": "https://github.com/soberbw/shanghao/releases/tag/v3.5.7",
+  "html_url": "https://github.com/soberbw/shanghao/releases/tag/v3.5.9",
   "assets": [
     {
-      "sha256": "4c5025e8b0ba06ad1dc6655bb87430c1f1ea09385df81a5a22be0762f4bbdc27",
-      "size": 206993945,
-      "name": "ShangHao-3.5.7-Setup-x64.exe",
-      "browser_download_url": "https://47.94.230.179/downloads/v3.5.7/ShangHao-3.5.7-Setup-x64.exe"
+      "name": "ShangHao-3.5.9-Setup-x64.exe",
+      "sha256": "19bd9f6c940c5ba363cc03cbd51ed510034b8297e04d35c5525db0e59c5d41d1",
+      "size": 200348689,
+      "browser_download_url": "https://47.94.230.179/downloads/v3.5.9/ShangHao-3.5.9-Setup-x64.exe"
     }
   ],
-  "published_at": "2026-12-27T12:53:58Z"
+  "published_at": "2027-01-01T08:39:00.159Z"
 }
