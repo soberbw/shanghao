@@ -1,17 +1,17 @@
 {
-  "tag_name": "v3.5.10",
+  "tag_name": "v3.5.11",
   "highlights": [
-    "修复逆战：未来游戏识别",
-    "优化游戏专属图标显示"
+    "窗口自动适配分辨率和缩放",
+    "手机麦克风统一扫码连接"
   ],
-  "html_url": "https://github.com/soberbw/shanghao/releases/tag/v3.5.10",
+  "html_url": "https://github.com/soberbw/shanghao/releases/tag/v3.5.11",
   "assets": [
     {
-      "size": 200347534,
-      "name": "ShangHao-3.5.10-Setup-x64.exe",
-      "sha256": "d0f128345dc16b9a182d683f7c1df7c4b80d5692b435bc1021a8a5068dbf1609",
-      "browser_download_url": "https://47.94.230.179/downloads/v3.5.10/ShangHao-3.5.10-Setup-x64.exe"
+      "name": "ShangHao-3.5.11-Setup-x64.exe",
+      "browser_download_url": "https://47.94.230.179/downloads/v3.5.11/ShangHao-3.5.11-Setup-x64.exe",
+      "size": 200349766,
+      "sha256": "d80dc705df00e5c4190b5ff7fd8f493162b207eaf60e08825471fdc5edbc3d14"
     }
   ],
-  "published_at": "2027-01-01T10:21:09.1013481Z"
+  "published_at": "2027-01-01T17:23:16.1893723Z"
 }
