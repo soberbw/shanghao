@@ -1,17 +1,16 @@
 {
-  "tag_name": "v3.5.11",
+  "tag_name": "v3.5.12",
   "highlights": [
-    "窗口自动适配分辨率和缩放",
-    "手机麦克风统一扫码连接"
+    "修复登录后跳到设置页"
   ],
-  "html_url": "https://github.com/soberbw/shanghao/releases/tag/v3.5.11",
+  "html_url": "https://github.com/soberbw/shanghao/releases/tag/v3.5.12",
   "assets": [
     {
-      "name": "ShangHao-3.5.11-Setup-x64.exe",
-      "browser_download_url": "https://47.94.230.179/downloads/v3.5.11/ShangHao-3.5.11-Setup-x64.exe",
-      "size": 200349766,
-      "sha256": "d80dc705df00e5c4190b5ff7fd8f493162b207eaf60e08825471fdc5edbc3d14"
+      "sha256": "77721f99e6297d2bb4b73e9a772cea56cee950e3300acb4843c5b9d092807321",
+      "name": "ShangHao-3.5.12-Setup-x64.exe",
+      "browser_download_url": "https://47.94.230.179/downloads/v3.5.12/ShangHao-3.5.12-Setup-x64.exe",
+      "size": 200349847
     }
   ],
-  "published_at": "2027-01-01T17:23:16.1893723Z"
+  "published_at": "2027-01-01T18:34:46.2789103Z"
 }
